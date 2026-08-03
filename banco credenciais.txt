@@ -1,0 +1,1 @@
+docker run --name banco_guimcv -e POSTGRES_PASSWORD=785612 -p 5420:5420 -d postgres
