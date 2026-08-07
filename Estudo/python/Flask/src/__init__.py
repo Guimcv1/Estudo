@@ -1,5 +1,6 @@
 from flask import Flask
-from ..connection import db, Config
+from .connection import db, Config
+from flask_marshmallow import Marshmallow
 
 def create_app():
     app = Flask(__name__)

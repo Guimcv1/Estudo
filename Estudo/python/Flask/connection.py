@@ -3,6 +3,7 @@ import dotenv
 from flask_sqlalchemy import SQLAlchemy
 from sqlalchemy.orm import DeclarativeBase
 
+
 dotenv.load_dotenv()
 
 db = SQLAlchemy()

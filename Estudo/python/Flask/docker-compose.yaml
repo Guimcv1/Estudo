@@ -28,4 +28,3 @@ services:
 
 volumes:
   psql_data:
-
